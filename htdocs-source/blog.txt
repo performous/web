@@ -1,5 +1,52 @@
 News
 
+:h2:2026-12-31 - Performous 1.4.0 released
+
+It's been about three years since Performous 1.3.1, so this one was long overdue. We fixed a lot of crashes and gameplay bugs, got the song cache working again and gave the high-scores some love.
+
+Thanks to everyone who tested the release candidate! With your help we could solve a couple of final things before the release.
+
+If you have a large song library you'll notice the first improvement right away: starting up is a lot faster now that the song cache works again. Changed songs, covers, music and videos are picked up automatically. Songs starting with a word like "The" or "A" could end up in the database more than once, which scattered their high-scores. Those duplicates are now merged, and your scores along with them.
+
+New features:
+
+	The volume is evened out between songs that have Replay Gain information
+	UltraStar songs with an instrumental track use it when you mute the vocals
+	Choose how many high-scores are kept per song and the minimum score to get on the list
+	High-scores can show dates like "yesterday" or "last week"
+	A colored marker shows whose score is being entered, and the last used player is remembered per microphone or instrument while you play
+	Sustained guitar notes don't need the whammy bar anymore, just like in Rock Band and Guitar Hero
+	Choose how loud a track stays after a missed note, and turn off losing points for missed notes on instruments and dance
+	Microphone pass-through can be limited to when you're singing
+	A QR code on the main menu opens the webserver on your phone
+	Support for WebP images and the RetroCult Mods V3 Wii Guitar Adapter
+
+Some of the bugfixes:
+
+	Songs with multiple vocal tracks can be selected again
+	3-note chords count towards your combo and guitar pull-offs work again
+	Several fixes for hitting dance notes
+	You can add new players on the high-score screen again
+	No more random colored boxes around text and images
+	Searching in the webserver works again, and so does remote access on Windows
+	A mistake in the config file doesn't stop Performous from starting anymore
+	Fixed a crash on Windows when starting with special characters in paths
+
+All 16 languages are now complete! We did use AI to translate the missing texts and native speakers haven't checked them yet. If something looks off in your language, please let us know or join our Discord to help out.
+
+Under the hood big parts of the code were cleaned up and are now covered by unit tests. That should make it easier to keep Performous stable from here on.
+
+Good to know before you update:
+
+	Microphone pass-through is reset to "Off" once, because it has a new option. If you use it, turn it on again in the audio settings.
+	On Windows the webserver is only available in the msvc installer, not in the msys-w64 one.
+	The macOS build is made for Intel (x86_64) and needs macOS 12 or newer.
+	There are new packages for Ubuntu 24.04 and 26.04, Debian 13 and Fedora 40 up to 45. Ubuntu 20.04, Debian 10 and 11 and Fedora 35 up to 38 are no longer supported.
+
+This is only a selection. The full list of changes, and the people who made them, is in the <a href="https://github.com/performous/performous/releases/tag/1.4.0" target="_blank">release notes on GitHub</a>. You can get the new version from the <a href="download">download page</a>.
+
+Happy performing!
+
 :h2:2023-11-24 - Performous 1.3.1 released
 
 Soon after the Performous 1.3.0 release we were notified about a couple of bugs.
