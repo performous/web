@@ -33,7 +33,7 @@ jobs:
           cp -rp ./htdocs-binary/* ./web-output
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: web-output
           path: './web-output'
@@ -56,18 +56,18 @@ jobs:
         uses: actions/configure-pages@v3
 
       - name: Download artifacts
-        uses: actions/download-artifact@v2
+        uses: actions/download-artifact@v8
         with:
            name: web-output
            path: './web-output'
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v5
         with:
           # Upload web-output folder
           path: './web-output'
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v5
           
