@@ -28,7 +28,7 @@ function smartDownload() {
   const platform = navigator.userAgentData.platform
   if (platform === "Windows") {
     // Windows
-    e.href = "https://github.com/performous/performous/releases/download/1.4.0/Performous-1.4.0-msvc.exe"
+    e.href = "https://github.com/performous/performous/releases/download/1.4.0/Performous-1.4.0-windows_msvc.exe"
     e.title = "Performous 1.4.0 (Windows)"
   } else if (platform === "Linux") {
     // Linux
